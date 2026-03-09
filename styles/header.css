@@ -1,0 +1,97 @@
+.container-header {
+    color: var(--branco);
+    background-color: var(--vermelho1);
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.container-header::after {
+    content: "";
+    position: absolute;
+    bottom: 0; 
+    left: 0;
+    width: 100%;
+    height: 6px; 
+    background-size: 6px 6px; 
+    background-image: conic-gradient(
+        #000 0.25turn, 
+        #fff 0.25turn 0.5turn, 
+        #000 0.5turn 0.75turn, 
+        #fff 0.75turn);
+}
+
+header h1 {
+    font-family: 'fonte-brittany';
+    font-size: 2em;
+    margin: 0 .75em 0 .75em;
+    position: relative;
+    top: .1em;
+    min-width: 3.75em;
+}
+
+header h1 a {
+    text-decoration: none;
+    color: var(--branco);
+}
+
+.linha-vert {
+    height: 55%;
+    border-right: .5px solid var(--dourado);
+}
+
+#slogan {
+    display: block;
+    font-family: var(--fonte-forum);
+    font-size: 1.25em;
+    margin: 0 1em;
+    min-width: 5.5em;
+    word-wrap: break-word;
+}
+
+#container-botao {
+    margin-right: .75em;
+    margin-left: auto;
+}
+
+#botao-menu {
+    color: var(--branco);
+    font-family: var(--fonte-rammetto);
+    font-size: 1.5em;
+    cursor: pointer;           /* Restaura o ponteiro de clique */
+    border: none;              /* Remove borda */
+    background: none;          /* Remove fundo */
+    padding: 0;                /* Remove preenchimento */
+}
+
+#botao-menu:hover {
+    scale: 1.2;
+    color: var(--dourado);
+}
+
+#menu-nav {
+    display: none;
+}
+
+.menu {
+    gap: .5em;
+    display: flex;
+}
+
+.menu li {
+    font-family: var(--fonte-forum);
+    display: flex;
+    align-items: center;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: var(--branco);
+    font-size: 1.25em;
+    font-family: var(--fonte-rammetto);
+    white-space: nowrap;  
+}
+
+.menu li a:hover {
+    color: var(--dourado);
+}

@@ -1,0 +1,60 @@
+.trofeus {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.trofeu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 2em;
+    background: var(--branco);
+    border-radius: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.16);
+}
+
+.trofeu  div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+    position: relative;
+}
+
+.trofeu:hover {
+    color: var(--vermelho1);
+    border: 2px solid var(--vermelho1);
+}
+
+.trofeu img {
+    border-radius: 10px 10px 0 0;
+    width: 70vw;
+    border-bottom: 2px solid var(--vermelho1);
+
+}
+
+.trofeu__info {
+    display: flex;
+    justify-content: space-between;
+    gap: .5em;
+    width: 90%;
+    margin: .5em auto;
+}
+
+.trofeu__info button {
+    width: 100%;
+    align-self: center;
+    padding: .5em;
+    border: 1px solid var(--branco);
+    border-radius: 10px;
+    background-color: #cab690;
+    color: var(--branco);            
+    font: inherit;
+    cursor: pointer;
+}
+
+.trofeu__info button:hover {
+    background-color: var(--dourado);
+}

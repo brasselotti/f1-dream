@@ -1,0 +1,323 @@
+@import url('https://fonts.googleapis.com/css2?family=Forum&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Rammetto+One&display=swap');
+@import url('./reset.css'); @import url('./header.css'); @import url('./sobre.css'); @import url('./loja.css'); @import url('./noticias.css'); @import url('./contato.css');
+
+@font-face {
+    font-family: 'fonte-brittany';
+    src: url('./assets/BrittanySignature.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --branco: #fff;
+    --cinza: #e3d7d7;
+    --dourado: #b0883d;
+    --vermelho1: #990000;
+    --fonte-forum: "forum", sans-serif;
+    --fonte-rammetto: "Rammetto One", sans-serif;
+    --fonte-montserrat: "Montserrat", sans-serif;
+}
+
+html {
+    font-size: 16px;
+    background-color: var(--cinza);
+}
+
+body {
+    font-size: 16px;
+}
+
+b {
+    font-weight: bold;
+    font-family: var(--fonte-rammetto);
+    font-family: "fonte-brittany";
+}
+
+main {
+    padding: 1em 1.5em;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+#btn-topo {
+    display: none;
+}
+
+#btn-topo.btn--ativo {
+    display: block;
+    background-color: color-mix(#cab690, transparent 7.5%);
+    color: var(--branco);
+    font-weight: bold;
+    border-radius: 15px;
+    border: 1px solid var(--branco);
+    cursor: pointer;
+    width: fit-content;
+    padding: .5em;
+    font-size: 1em;
+    position: fixed;
+    bottom: 1em;
+    right: 1em;
+    z-index: 2;
+}
+
+#btn-topo:hover {
+    background-color: var(--dourado);
+}
+
+
+
+h2 {
+    text-align: center;
+    font-family: var(--fonte-rammetto);
+    font-size: 1.75rem;
+    color: var(--dourado);
+    margin-bottom: .5em;
+}
+
+section {
+    padding: 1em;
+    font-family: var(--fonte-montserrat);
+}
+
+section p {
+    text-align: justify;
+}
+
+@media screen and (max-width: 640px) {
+    .container-header {
+        height: 15vw;
+    }
+
+    #menu-nav.ativo {
+    display: flex;
+    position: absolute;
+    top: calc(15vw);
+    right: 0;
+    background-color: color-mix(in srgb, var(--vermelho1), transparent 17.5%);
+    padding: .75em;
+    z-index: 1;
+    border: 2px solid var(--dourado);
+    border-top: none;
+    border-radius: 0 0 10px 10px;
+    }
+
+    .menu li:nth-child(2) {
+    padding-top: .75em;
+    padding-bottom: .75em;
+    border-top: 1px solid var(--dourado);
+    border-bottom: 1px solid var(--dourado);
+    }
+
+    nav ul li .linha-vert {
+        display: none;
+    }
+
+    .menu {
+        flex-direction: column;
+    }
+
+    #p-sobre {
+    margin-top: .875em;
+    }
+}
+
+
+@media screen and (min-width: 641px) and (max-width: 1023px) {    
+    .container-header {
+        height: 13vw;
+    }
+    
+    header h1 {
+        font-size: 5.5vw;
+        
+    }
+
+    #slogan {
+        font-size: 2.25vw;
+    }
+
+    #container-botao {
+        display: none;
+    }
+
+    #menu-nav {
+        display: block;
+        margin: 0 .75em;
+    }
+
+    .menu li a {
+        font-size: 1.75vw; 
+    }
+
+    nav ul li .linha-vert {
+        display: block;
+        height: 2em;
+        margin: 0 1em;
+    }
+
+    .container-sobre {
+        display: flex;
+        flex-direction: row;
+        gap: 2em;
+        align-items: center;
+    }
+
+    #carrossel-img {
+        max-width: 40vw;
+    }
+
+    #p-sobre {
+        font-size: 2.25vw;
+    }
+
+    .artigos {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .trofeus {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        max-width: 100%;
+        grid-gap: 2em;
+        place-items: center;
+    }
+
+    .trofeu {
+        margin-bottom: 0;
+        max-width: 340px;
+    }
+
+    .trofeu img {
+        max-width: 100%;
+    }
+}
+
+
+@media screen and (min-width: 1024px) {
+    .container-header {
+        min-height: 7em;
+        height: 17.5vh;
+    }
+    
+    header h1 {
+        font-size: 2.5em;
+    }
+
+    main {
+        padding: 2.5rem 4rem;
+    }
+
+    #slogan {
+        font-size: 2em;
+    }
+
+    #container-botao {
+        display: none;
+    }
+
+    #menu-nav {
+        display: block;
+        margin: 0 1em 0 auto;
+    }
+    
+    nav ul li .linha-vert {
+        display: block;
+        height: 3em;
+        margin: 0 1.5em;
+    }
+
+    .menu li a {
+        font-size: clamp(1vw, 1.5vw, 1.75vw);    
+    }
+
+    h2 {
+        text-align: start;
+    }
+
+    .main-layout-wrapper {
+        display: grid;
+        grid-template-columns: 3fr 1fr;
+        grid-template-rows: min-content;
+        align-items: start;
+        align-content: start;
+        gap: 2em;
+
+    }
+
+    #sobre, #loja, #contato {grid-column: 1;}
+    #noticias {
+        grid-column: 2; 
+        grid-row: 1 / 4;
+        align-self: start;
+        max-width: 25vw;
+        margin-left: 1em;
+    }
+
+    #noticias {
+        background-color:  color-mix(in srgb, var(--vermelho1), transparent 17.5%);        border-left: 1px solid var(--vermelho1);
+        padding: 32px;
+        margin: 0;
+    }
+
+    .art-noticia {
+        box-shadow: none;
+    }
+
+    .container-sobre {
+        display: grid;
+        grid-template-columns: 1fr 4fr;
+        width: 100%;
+        gap: 2em;
+    }
+
+    #carrossel-img {
+        max-width: 25vw;
+    }
+
+    #p-sobre {
+        font-size: 1.5vw;
+    }
+
+    .artigos {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5em;
+        width: 100%;
+    }
+
+    .trofeus {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        max-width: 100%;
+        grid-gap: 2em;
+        place-items: center;
+        align-items: stretch;
+    }
+
+    .trofeu {
+        margin-bottom: 0;
+        max-width: 340px;
+
+    }
+
+    .trofeu img {
+        max-width: 100%;
+    }
+
+    .trofeu__info {
+        font-size: .85vw;
+    }
+
+    .container-contato {
+        flex-direction: row;
+    }
+
+    .sugestoes, .local {
+        height: 30vh;
+        width: 47.5%;
+    }
+}

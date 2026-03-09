@@ -1,0 +1,54 @@
+.container-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    align-items: center;
+    justify-content: space-between;
+}
+
+h3 {
+    font-weight: bold;
+    align-self: center;
+    text-transform: uppercase;
+}
+
+.sugestoes, .local {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: .35em;
+    border: 1.5px solid var(--vermelho1);
+    border-radius: 5px;
+    padding: 1em;
+}
+
+.local {
+    height: 50vh;
+}
+
+input {
+    height: 2em;
+}
+
+textarea {
+    height: 4em;
+}
+
+.sugestoes button {
+    width: 100%;
+    align-self: center;
+    padding: .5em;
+    border: 1px solid var(--branco);
+    border-radius: 10px;
+    background-color: #cab690;
+    color: var(--branco);            
+    cursor: pointer; 
+}
+
+.sugestoes button:hover {
+    background-color: var(--dourado);
+}
+
+textarea, input::placeholder {
+    font-family: Montserrat;
+}
